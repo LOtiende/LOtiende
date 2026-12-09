@@ -1,6 +1,7 @@
 <h1 align="center">Hello 👋, I'm Levin Otiende</h1>
-<h3 align="center">I am a committed IT professional with a strong interest in application and systems management, administration, and security. I have practical experience in application support and a foundational understanding of cybersecurity principles, with a focus on maintaining reliable, efficient, and secure IT environments.
-I am continuously developing my technical capabilities in application management, systems administration, database technologies, and cybersecurity, with a growing interest in application security, system security, and Vulnerability Assessment & Penetration Testing (VAPT). Driven by continuous learning, problem-solving, and innovation, I aim to bridge the gap between effective technology management and security to deliver dependable and secure IT solutions..</h3>
+<h3 align="center">I am a committed IT professional with a strong interest in Technical Product Management, Application and Systems Management, and Cybersecurity. I have practical experience in application management, a foundational understanding of cybersecurity principles, and a growing strength in product thinking. I am particularly interested in developing, managing, and securing reliable, efficient, and user-focused technology solutions.
+
+I am continuously expanding my technical and strategic capabilities in product management, application and systems administration, database technologies, and cybersecurity, with a growing focus on application security, system security, and Vulnerability Assessment and Penetration Testing (VAPT). Driven by continuous learning, analytical problem-solving, and innovation, I aim to bridge the gap between technology management, product strategy, and security to deliver dependable, secure, and value-driven IT solutions.</h3>
 
 - 🔭 Designed & developed an Official interior design portfolio website for Dala by Ojo  https://www.dalabyojo.com/ 
 
@@ -8,7 +9,7 @@ I am continuously developing my technical capabilities in application management
 
 - 🌱 I’m currently learning **APPLICATION & SYSTEM MANAGEMENT, APPLICATION SECURITY & TECHNICAL PRODUCT MANAGEMENT**
 
-- 📜 Certifications  Cyber Security analyst -Cyber Shujaa
+- 📜 Certifications  Security Analyst -Cyber Shujaa
 
 - 📫 How to reach me **levinotiende@gmail.com**
 
