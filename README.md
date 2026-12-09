@@ -1,15 +1,18 @@
-<h1 align="center">Hi 👋, I'm Levin Otiende</h1>
-<h3 align="center">Passionate and results-driven Information Systems professional. with professional experience in enterprise applications, networking, systems administration, and IT infrastructure, transitioning into software engineering and full-stack development. Skilled in building and supporting technology solutions while leveraging a strong foundation in databases, programming, Linux, and cloud-ready systems. Actively expanding expertise in modern web development, secure software design, and Vulnerability Assessment and Penetration Testing (VAPT) through hands-on labs and real-world projects. Adept at learning new technologies quickly, solving complex technical problems, and delivering reliable, secure, and scalable solutions. Committed to continuous learning and contributing to innovative teams that build impactful software.</h3>
+<h1 align="center">Hello 👋, I'm Levin Otiende</h1>
+<h3 align="center">I am a committed IT professional with a strong interest in application and systems management, administration, and security. I have practical experience in application support and a foundational understanding of cybersecurity principles, with a focus on maintaining reliable, efficient, and secure IT environments.
+I am continuously developing my technical capabilities in application management, systems administration, database technologies, and cybersecurity, with a growing interest in application security, system security, and Vulnerability Assessment & Penetration Testing (VAPT). Driven by continuous learning, problem-solving, and innovation, I aim to bridge the gap between effective technology management and security to deliver dependable and secure IT solutions..</h3>
 
-- 🔭 I’m currently working on an interior design website (development phase)
+- 🔭 Designed & developed an Official interior design portfolio website for Dala by Ojo  https://www.dalabyojo.com/ 
 
-- 🔭 I’m currently working on a tours and travel website (development phase)
+- 🔭 Designed & developed a custom travel/safaris/camping web platform for Bundutrek Safaris. https://www.bundutreksafaris.com/
 
-- 🌱 I’m currently learning **Software development data analytics and VAPT**
+- 🌱 I’m currently learning **APPLICATION & SYSTEM MANAGEMENT, APPLICATION SECURITY & TECHNICAL PRODUCT MANAGEMENT**
+
+- 📜 Certifications  Cyber Security analyst -Cyber Shujaa
 
 - 📫 How to reach me **levinotiende@gmail.com**
 
-- 📄 Know about my experiences [linkedin.com/in/levin-otiende-22090919b](linkedin.com/in/levin-otiende-22090919b)
+- 📄 Know about my work experiences [linkedin.com/in/levin-otiende-22090919b](linkedin.com/in/levin-otiende-22090919b)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
